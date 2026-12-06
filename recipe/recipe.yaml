@@ -334,6 +334,7 @@ about:
 extra:
   feedstock-name: glib
   recipe-maintainers:
+    - danyeaw
     - ccordoba12
     - jakirkham
     - scopatz
